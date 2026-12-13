@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "generator": {
+    "name": "book-to-skill",
+    "version": "2.1.0"
+  },
+  "generated_on": "2026-12-11",
+  "extraction_mode": "text",
+  "total_sources": 1,
+  "sources": [
+    {
+      "filename": "經濟預測革命  從混沌理論到大數據的決策新科學 = Making Sense of Chaos A Better Economics for a Better World (多伊恩・法默 (J. Doyne Farmer) 著  黃瑜安 譯) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+      "sha256": "cb44ebbf80842c06b0da9680f9261d8b8ae7630fb7a3d3753b405b218b63ab69",
+      "format": "epub",
+      "extraction_method": "ebooklib"
+    }
+  ]
+}
