@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "generator": {
+    "name": "book-to-skill",
+    "version": "2.1.0"
+  },
+  "generated_on": "2026-12-11",
+  "extraction_mode": "text",
+  "total_sources": 1,
+  "sources": [
+    {
+      "filename": "（中英双语版）稀缺大脑-Scarcity Brain (Michael Easter) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+      "sha256": "aa056cdcecd77954f2d77470af31d2aa5adf7bdd87c9e5935c8503708131b56d",
+      "format": "epub",
+      "extraction_method": "ebooklib"
+    }
+  ]
+}
