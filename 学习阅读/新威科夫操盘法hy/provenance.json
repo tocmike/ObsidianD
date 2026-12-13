@@ -1,0 +1,56 @@
+{
+  "skill": "wyckoff-meng-pdf-hy",
+  "source": "E:\\下载\\新威科夫操盘法：揭秘对冲基金不愿公开的交易策略（珍藏版） 舵手经典证券图书 华尔街专业机构成功驾驭市场的百年秘技 (孟洪涛) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+  "source_sha256": "a4cc67a1bec2b961a03ca2c8bf40cbe9d83eba4ebace30469f58283ea839fb07",
+  "source_bytes": 35995418,
+  "pages": 290,
+  "extractor": "pypdf",
+  "extraction_mode": "text",
+  "workdir": "E:\\AI\\DSH\\tmp-wyckpdf-hy",
+  "full_text_lines": 6165,
+  "full_text_bytes": 437339,
+  "chapter_ranges": {
+    "第01章-聪明钱解读市场的工具是什么.md": [
+      403,
+      1476
+    ],
+    "第02章-底部研究.md": [
+      1477,
+      2900
+    ],
+    "第03章-顶部研究.md": [
+      2901,
+      3793
+    ],
+    "第04章-持仓-洞察趋势的脉搏.md": [
+      3794,
+      4520
+    ],
+    "第05章-综合分析-进场持仓离场.md": [
+      4521,
+      5314
+    ],
+    "第06章-综合分析结果.md": [
+      5315,
+      5757
+    ]
+  },
+  "glossary_range": [
+    5755,
+    6077
+  ],
+  "rising_falling_terms_table": [
+    6051,
+    6076
+  ],
+  "afterword_range": [
+    6078,
+    6165
+  ],
+  "notes": [
+    "与 wyckoff-meng-pdf 同源同书，按用户要求换名另做一份。",
+    "引文用「」且逐字来自 full_text.txt，行号标在引文之后。",
+    "原书 150 余张走势图未读；图相关内容改写为看图要点，不编价格/K线根数/日期。",
+    "技能名 kebab-case，与目录名一致；中文只用于正文、文件名与 description。"
+  ]
+}
