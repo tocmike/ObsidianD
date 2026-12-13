@@ -1376,12 +1376,12 @@
     "scroll": 0,
     "cursor": {
       "from": {
-        "line": 22,
-        "ch": 21
+        "line": 9,
+        "ch": 0
       },
       "to": {
-        "line": 22,
-        "ch": 21
+        "line": 9,
+        "ch": 0
       }
     },
     "expandedKeys": []
@@ -6725,12 +6725,12 @@
     "scroll": 7.133607622347337,
     "cursor": {
       "from": {
-        "line": 21,
-        "ch": 0
+        "line": 19,
+        "ch": 21
       },
       "to": {
-        "line": 21,
-        "ch": 0
+        "line": 19,
+        "ch": 27
       }
     }
   },
@@ -6850,14 +6850,61 @@
   "学习阅读/wyckoff-trading/SKILL.md": {
     "cursor": {
       "from": {
-        "line": 4,
+        "line": 35,
+        "ch": 56
+      },
+      "to": {
+        "line": 35,
+        "ch": 60
+      }
+    },
+    "scroll": 27.807134894091416
+  },
+  "学习阅读/wyckoff-trading/cheatsheet.md": {
+    "scroll": 33.00122549019608
+  },
+  "学习阅读/wyckoff-trading/patterns.md": {
+    "scroll": 26.489966555183948,
+    "cursor": {
+      "from": {
+        "line": 51,
+        "ch": 53
+      },
+      "to": {
+        "line": 51,
+        "ch": 53
+      }
+    }
+  },
+  "学习阅读/wyckoff-trading/chapters/ch06-case-outcomes-and-discipline.md": {
+    "scroll": 0
+  },
+  "学习阅读/wyckoff-trading/chapters/ch02-bottom-accumulation.md": {
+    "cursor": {
+      "from": {
+        "line": 22,
         "ch": 0
       },
       "to": {
-        "line": 4,
+        "line": 22,
         "ch": 0
       }
     },
-    "scroll": 18.493872549019606
+    "scroll": 1.313112745098039
+  },
+  "学习阅读/新威科夫操盘法pdf/模式.md": {
+    "scroll": 0
+  },
+  "01 周期记录/01 大A/天眼源码.md": {
+    "cursor": {
+      "from": {
+        "line": 28,
+        "ch": 40
+      },
+      "to": {
+        "line": 16,
+        "ch": 0
+      }
+    }
   }
 }
