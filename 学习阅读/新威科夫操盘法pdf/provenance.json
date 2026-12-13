@@ -1,0 +1,44 @@
+{
+  "skill": "wyckoff-meng-pdf",
+  "title": "新威科夫操盘法：揭秘对冲基金不愿公开的交易策略（珍藏版）",
+  "author": "孟洪涛（Edward Meng）",
+  "source_file": "E:\\下载\\新威科夫操盘法：揭秘对冲基金不愿公开的交易策略（珍藏版） 舵手经典证券图书 华尔街专业机构成功驾驭市场的百年秘技 (孟洪涛) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+  "source_bytes": 35995418,
+  "extraction": {
+    "tool": "book-to-skill/scripts/extract.py",
+    "mode": "text",
+    "workdir": "E:\\AI\\DSH\\tmp-wyckpdf",
+    "lines": 6165,
+    "sha256": "7af42b78a89e4329fe2bdc3df528a8a983e69f8e8878523fc27df99360be6a39"
+  },
+  "scope": "文字部分（正文、脚注、术语解释表、后记）；书中 150 余张走势图未读取，图相关段落改写为「看图要点」清单",
+  "line_refs": "正文中 L 行号指向 PDF 提取的 full_text.txt（1 行 = 原文 1 行）",
+  "chapters": [
+    {
+      "file": "章节/第01章-聪明钱解读市场的工具是什么.md",
+      "lines": "L403–L1476"
+    },
+    {
+      "file": "章节/第02章-底部研究.md",
+      "lines": "L1477–L2900"
+    },
+    {
+      "file": "章节/第03章-顶部研究.md",
+      "lines": "L2901–L3793"
+    },
+    {
+      "file": "章节/第04章-持仓-洞察趋势的脉搏.md",
+      "lines": "L3794–L4520"
+    },
+    {
+      "file": "章节/第05章-综合分析-进场持仓离场.md",
+      "lines": "L4521–L5314"
+    },
+    {
+      "file": "章节/第06章-综合分析结果.md",
+      "lines": "L5315–L5757"
+    }
+  ],
+  "quote_verification": "全部「」引文去空白后与全文逐字比对，0 处不符（跨图注断行的句子按段拆分并各自标注行号）",
+  "generated_at": "2026-12-13"
+}
