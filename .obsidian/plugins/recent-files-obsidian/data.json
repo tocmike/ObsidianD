@@ -5,6 +5,10 @@
       "path": "学习阅读/新威科夫操盘法pdf/术语表.md"
     },
     {
+      "basename": "SKILL",
+      "path": "学习阅读/新威科夫操盘法pdf/SKILL.md"
+    },
+    {
       "basename": "术语表",
       "path": "学习阅读/新威科夫操盘法/术语表.md"
     },
@@ -13,16 +17,16 @@
       "path": "学习阅读/新威科夫操盘法/SKILL.md"
     },
     {
-      "basename": "SKILL",
-      "path": "学习阅读/新威科夫操盘法pdf/SKILL.md"
-    },
-    {
-      "basename": "速查表",
-      "path": "学习阅读/稀缺/速查表.md"
+      "basename": "模式",
+      "path": "学习阅读/新威科夫操盘法/模式.md"
     },
     {
       "basename": "SKILL",
       "path": "学习阅读/稀缺/SKILL.md"
+    },
+    {
+      "basename": "速查表",
+      "path": "学习阅读/稀缺/速查表.md"
     },
     {
       "basename": "SKILL",
@@ -195,10 +199,6 @@
     {
       "basename": "华衫 16 九变篇：原则比变通重要",
       "path": "学习阅读/华杉_孙子兵法/华衫 16 九变篇：原则比变通重要.md"
-    },
-    {
-      "basename": "华衫 15 军争篇 如何管理团队士气",
-      "path": "学习阅读/华杉_孙子兵法/华衫 15 军争篇 如何管理团队士气.md"
     }
   ],
   "omittedPaths": [],
